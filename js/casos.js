@@ -70,7 +70,8 @@ window.JC_CASOS = {
       id: 'trabalho', nome: 'Trabalho', quem: 'viviana',
       itens: [
         { id: 'rescisao', t: 'Demissão e verbas da rescisão', docs: ['Carteira de trabalho (física ou digital)', 'Termo de rescisão (TRCT)', 'Últimos contracheques', 'Extrato do FGTS'] },
-        { id: 'horas', t: 'Horas extras, FGTS ou carteira não assinada', docs: ['Contracheques', 'Extrato do FGTS', 'Prints de conversas e escalas de horário', 'Nomes de colegas que podem confirmar'] }
+        { id: 'horas', t: 'Horas extras, FGTS ou carteira não assinada', docs: ['Contracheques', 'Extrato do FGTS', 'Prints de conversas e escalas de horário', 'Nomes de colegas que podem confirmar'] },
+        { id: 'acidente', t: 'Acidente de trabalho ou doença do trabalho', docs: ['CAT (Comunicação de Acidente de Trabalho), se a empresa abriu', 'Atestados, laudos e exames médicos', 'Carteira de trabalho e últimos contracheques', 'Fotos do local e nomes de quem viu, se tiver'] }
       ]
     },
     {

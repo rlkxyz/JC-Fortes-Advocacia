@@ -41,11 +41,12 @@
   /* ---------- escudos dos advogados se desenham ---------- */
   g.utils.toArray('.advogado').forEach((card, i) => {
     const contorno = card.querySelector('.selo-escudo path');
-    const letras = card.querySelector('.selo-letras');
+    // Com foto (Dra. Viviana) o que aparece depois do contorno e a foto; sem foto, as iniciais.
+    const miolo = card.querySelector('.selo-letras, .com-foto img');
     if (!contorno) return;
     const tl = g.timeline({ scrollTrigger: { trigger: card, start: 'top 85%', once: true } });
-    tl.fromTo(contorno, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: calmo ? 0.6 : 1.5, ease: 'power2.inOut', delay: i * 0.12 })
-      .fromTo(letras, { opacity: 0 }, { opacity: 1, duration: 0.5 }, '-=0.5');
+    tl.fromTo(contorno, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: calmo ? 0.6 : 1.5, ease: 'power2.inOut', delay: i * 0.12 });
+    if (miolo) tl.fromTo(miolo, { opacity: 0 }, { opacity: 1, duration: 0.5 }, '-=0.5');
   });
 
   /* ---------- mapa ---------- */
