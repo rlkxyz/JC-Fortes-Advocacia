@@ -41,12 +41,21 @@
   /* ---------- escudos dos advogados se desenham ---------- */
   g.utils.toArray('.advogado').forEach((card, i) => {
     const contorno = card.querySelector('.selo-escudo path');
-    // Com foto (Dra. Viviana) o que aparece depois do contorno e a foto; sem foto, as iniciais.
-    const miolo = card.querySelector('.selo-letras, .com-foto img');
+    // So o card sem foto (escudo com iniciais) tem contorno pra desenhar.
+    const miolo = card.querySelector('.selo-letras');
     if (!contorno) return;
     const tl = g.timeline({ scrollTrigger: { trigger: card, start: 'top 85%', once: true } });
     tl.fromTo(contorno, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: calmo ? 0.6 : 1.5, ease: 'power2.inOut', delay: i * 0.12 });
     if (miolo) tl.fromTo(miolo, { opacity: 0 }, { opacity: 1, duration: 0.5 }, '-=0.5');
+  });
+
+  /* ---------- retrato de cada advogado: entra se aproximando e clareando ---------- */
+  g.utils.toArray('.advogado-retrato img').forEach((foto, i) => {
+    g.fromTo(foto, { scale: 1.14, filter: 'brightness(0.35) saturate(0.6)' }, {
+      scale: 1, filter: 'brightness(1) saturate(1)', duration: calmo ? 0.7 : 1.8, ease: 'power2.out', delay: i * 0.12,
+      clearProps: 'transform,filter',
+      scrollTrigger: { trigger: foto.closest('.advogado'), start: 'top 85%', once: true },
+    });
   });
 
   /* ---------- mapa ---------- */
