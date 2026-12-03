@@ -86,7 +86,8 @@ window.JC_CASOS = {
       itens: [
         { id: 'intimacao', t: 'Recebi intimação ou fui chamado na delegacia', docs: ['A intimação que recebeu', 'Boletim de ocorrência, se tiver', 'Número do inquérito ou do processo'] },
         { id: 'defesa', t: 'Defesa em processo criminal', docs: ['Número do processo', 'Denúncia ou citação recebida', 'Documentos e nomes de testemunhas'] },
-        { id: 'vitima', t: 'Fui vítima de um crime', docs: ['Boletim de ocorrência', 'Provas que tiver: prints, fotos, laudos', 'Nomes de testemunhas'] }
+        { id: 'vitima', t: 'Fui vítima de um crime', docs: ['Boletim de ocorrência', 'Provas que tiver: prints, fotos, laudos', 'Nomes de testemunhas'] },
+        { id: 'revisao', t: 'Revisão criminal (condenação que já não cabe recurso)', docs: ['Número do processo', 'Cópia da sentença e do acórdão, se tiver', 'Provas novas ou documentos que não foram analisados'] }
       ]
     },
     {

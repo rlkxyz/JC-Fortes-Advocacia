@@ -366,6 +366,7 @@ button, textarea { font: inherit; color: inherit; }
 }
 .retrato-jose { --foco: 40% 18%; }
 .retrato-viviana { --foco: 60% 16%; }
+.retrato-ezio { --foco: 50% 20%; }
 /* o escuro que segura o texto */
 .advogado-retrato::after {
   content: ""; position: absolute; inset: 0; z-index: 1;
